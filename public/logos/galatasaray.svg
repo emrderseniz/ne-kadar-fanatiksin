@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120">
+  <defs>
+    <linearGradient id="gs-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8102E"/>
+      <stop offset="100%" stop-color="#9B0A20"/>
+    </linearGradient>
+  </defs>
+  <path d="M50 2 L93 18 L93 65 Q93 95 50 118 Q7 95 7 65 L7 18 Z" fill="url(#gs-bg)" stroke="#FFD700" stroke-width="3"/>
+  <path d="M50 10 L85 23 L85 63 Q85 88 50 108 Q15 88 15 63 L15 23 Z" fill="none" stroke="#FFD700" stroke-width="1" opacity="0.5"/>
+  <text x="50" y="58" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="32" fill="#FFD700">GS</text>
+  <line x1="25" y1="68" x2="75" y2="68" stroke="#FFD700" stroke-width="1.5" opacity="0.6"/>
+  <text x="50" y="82" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#FFD700" opacity="0.8">1905</text>
+  <polygon points="50,88 53,95 60,95 54,99 56,106 50,102 44,106 46,99 40,95 47,95" fill="#FFD700" opacity="0.7"/>
+</svg>
